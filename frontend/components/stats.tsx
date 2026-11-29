@@ -2,9 +2,14 @@ import { baseinfo } from "../dictionary/baseinfo";
 
 export default function Stats({ avatarDetailList }: any) {
   function find(id: any) {
-    console.log(baseinfo[id]);
-    // return baseinfo[id];
-    return baseinfo[id].name;
+    return (
+      <div>
+        {baseinfo[id].name}
+        {baseinfo[id].rarity}
+        {baseinfo[id].element}
+        {baseinfo[id].path}
+      </div>
+    );
   }
 
   return (
