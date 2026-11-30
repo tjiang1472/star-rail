@@ -14,9 +14,10 @@ export default function Stats({ avatarDetailList }: any) {
 
   return (
     <div>
-      {avatarDetailList?.map((character: any) => (
+      {/* {avatarDetailList?.map((character: any) => (
         <div key={character.avatarId}>{find(character.avatarId)}</div>
-      ))}
+      ))} */}
+      {find(avatarDetailList.avatarId)}
     </div>
   );
 }

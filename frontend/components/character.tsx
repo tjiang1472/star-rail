@@ -3,10 +3,10 @@ import Stats from "../components/stats";
 import { useState } from "react";
 export default function Characters({ avatarDetailList }: any) {
   function log() {
-    console.log(avatarDetailList);
+    console.log(active);
   }
 
-  const [active, setActive] = useState<TBD>();
+  const [active, setActive] = useState<any>();
 
   return (
     <div>
@@ -15,11 +15,13 @@ export default function Characters({ avatarDetailList }: any) {
         <img
           key={character.avatarId}
           src={`https://raw.githubusercontent.com/FortOfFans/HSR/main/spriteoutput/avatarroundicon/avatar/${character.avatarId}.png`}
+          style={{ cursor: "pointer" }}
+          onClick={() => setActive(character)}
         ></img>
       ))}
-      <Stats avatarDetailList={avatarDetailList}></Stats>
-      {/* pass active status */}
-      <Relic avatarDetailList={avatarDetailList}></Relic>
+      {/* <Stats avatarDetailList={avatarDetailList}></Stats> */}
+      {active && <Stats avatarDetailList={active}></Stats>}
+      {active && <Relic avatarDetailList={active}></Relic>}
     </div>
   );
 }
