@@ -1,4 +1,4 @@
-export const relic: any = {
+export const relicstat: any = {
   HPDelta: "HP",
   HPAddedRatio: "HP%",
   AttackDelta: "ATK",
@@ -6,10 +6,13 @@ export const relic: any = {
   DefenceDelta: "DEF",
   DefenceAddedRatio: "DEF%",
   SpeedDelta: "SPD",
-  CriticalChanceBase: "Crit Rate%",
   CriticalDamageBase: "Crit Damage%",
-  StatusProbabilityBase: "Effect Hit Rate%",
-  StatusResistanceBase: "Effect Res%",
+  CriticalChanceBase: "Crit Rate%",
+  CriticalChance: "Crit Rate%",
+  CriticalDamage: "Crit Damage%",
+  StatusProbability: "Effect Hit Rate%",
+  StatusResistance: "Effect Res%",
+  BreakDamageAddedRatioBase: "Break Effect%",
   BreakDamageAddedRatio: "Break Effect%",
   IceAddedRatio: "Ice Damage%",
   FireAddedRatio: "Fire Damage%",

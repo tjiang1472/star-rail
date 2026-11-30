@@ -1,9 +1,12 @@
 import Relic from "../components/relics";
 import Stats from "../components/stats";
+import { useState } from "react";
 export default function Characters({ avatarDetailList }: any) {
   function log() {
     console.log(avatarDetailList);
   }
+
+  const [active, setActive] = useState<TBD>();
 
   return (
     <div>
@@ -15,6 +18,7 @@ export default function Characters({ avatarDetailList }: any) {
         ></img>
       ))}
       <Stats avatarDetailList={avatarDetailList}></Stats>
+      {/* pass active status */}
       <Relic avatarDetailList={avatarDetailList}></Relic>
     </div>
   );

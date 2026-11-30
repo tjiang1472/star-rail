@@ -1,4 +1,24 @@
+import { relicstat } from "../dictionary/relictype";
+
 export default function Relic({ avatarDetailList }: any) {
+  function find(name: any) {
+    return <div>{relicstat[name]}</div>;
+  }
+  function multiply(value: any) {
+    let notPercent = false;
+    if (value < 1) {
+      notPercent = true;
+    }
+    return (
+      <div>
+        {notPercent ? (
+          <div>{(value * 100).toFixed(1)}%</div>
+        ) : (
+          <div>{value.toFixed(1)}</div>
+        )}
+      </div>
+    );
+  }
   return (
     <div>
       {avatarDetailList?.map((character: any) => (
@@ -12,8 +32,8 @@ export default function Relic({ avatarDetailList }: any) {
                 +{relic.level}
                 {relic._flat.props.map((test: any, index: number) => (
                   <div key={index}>
-                    {test.type}
-                    {test.value}
+                    {find(test.type)}
+                    {multiply(test.value)}
                   </div>
                 ))}
               </div>
