@@ -1,5 +1,6 @@
 import Relic from "../components/relics";
 import Stats from "../components/stats";
+import Splash from "../components/splash";
 import { useState } from "react";
 export default function Characters({ avatarDetailList }: any) {
   function log() {
@@ -19,7 +20,7 @@ export default function Characters({ avatarDetailList }: any) {
           onClick={() => setActive(character)}
         ></img>
       ))}
-      {/* <Stats avatarDetailList={avatarDetailList}></Stats> */}
+      {active && <Splash avatarDetailList={active}></Splash>}
       {active && <Stats avatarDetailList={active}></Stats>}
       {active && <Relic avatarDetailList={active}></Relic>}
     </div>

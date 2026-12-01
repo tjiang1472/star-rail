@@ -18,6 +18,8 @@ export default function Stats({ avatarDetailList }: any) {
         <div key={character.avatarId}>{find(character.avatarId)}</div>
       ))} */}
       {find(avatarDetailList.avatarId)}
+      {avatarDetailList.level}
+      {avatarDetailList.rank}
     </div>
   );
 }
